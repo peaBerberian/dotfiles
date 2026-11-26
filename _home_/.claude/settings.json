@@ -2,13 +2,27 @@
   "permissions": {
     "defaultMode": "default"
   },
-  "autoMemoryEnabled": false,
   "statusLine": {
     "type": "command",
-    "command": "jq -r '\"ctx \\(.context_window.used_percentage // 0 | floor)% | 5h \\(.rate_limits.five_hour.used_percentage // 0 | floor)% | 7d \\(.rate_limits.seven_day.used_percentage // 0 | floor)%\"'"
+    "command": "jq -r '\"ctx \\(.context_window.used_percentage // 0 | floor)% | 5h \\(.rate_limits.five_hour.used_percentage // \"?\" | floor)% | 7d \\(.rate_limits.seven_day.used_percentage // \"?\" | floor)%\"'"
   },
-  "theme": "auto",
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true
+  },
+  "feedbackDrafts": "off",
+  "tui": "default",
+  "autoMemoryEnabled": false,
+  "theme": "auto",
+  "spinnerVerbs": {
+    "mode": "replace",
+    "verbs": ["Working"]
+  },
+  "env": {
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
   }
 }
