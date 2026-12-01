@@ -3,6 +3,7 @@
   border-radius: 0;
   font-size: 16px;
   min-height: 0;
+  min-width: 0;
   margin: 0px;
   padding: 0px;
 }
@@ -12,15 +13,26 @@ window#waybar {
   color: #e5e9f0;
 }
 
-#clock, #battery, #bluetooth, #cpu, #memory, #temperature, #language, #window, #workspaces, #backlight, #network, #pulseaudio, #custom-media, #tray, #mode, #idle_inhibitor {
+#clock,
+#battery,
+#bluetooth,
+#cpu,
+#memory,
+#temperature,
+#language,
+#window,
+#workspaces,
+#backlight,
+#network,
+#pulseaudio,
+#custom-media,
+#tray,
+#mode,
+#idle_inhibitor {
   background-color: rgba(0, 20, 25, 0.5);
   /* border-radius: 25px; */
   padding: 5px 10px;
   margin: 0px;
-}
-
-#language {
-  min-width: 50px;
 }
 
 #workspaces {
@@ -31,12 +43,12 @@ window#waybar {
   border: none;
   box-shadow: inherit;
   text-shadow: inherit;
-  border-radius: 24px;
   font-weight: bold;
   padding: 2px 4px;
   background: transparent;
-  margin: 0px 3px;
+  margin: 0px 0px;
   color: #fff;
+  font-family: monospace;
 }
 
 /* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
@@ -60,12 +72,13 @@ window#waybar {
   background-color: #bf616a;
 }
 
-#clock, #workspaces {
+#clock,
+#workspaces {
   padding: 5px 10px;
 }
 
 #mode {
-  background: #64727D;
+  background: #64727d;
   border-bottom: 3px solid #ffffff;
 }
 

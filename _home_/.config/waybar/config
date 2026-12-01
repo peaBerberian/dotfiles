@@ -143,7 +143,12 @@
     "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 2%+ -l 1"
   },
   "hyprland/language": {
-    "format": "⌨️  {}",
+    "format": "{}",
+    "format-en": "us",
+    "format-fr": "fr",
+  },
+  "niri/language": {
+    "format": "{}",
     "format-en": "us",
     "format-fr": "fr",
   },
