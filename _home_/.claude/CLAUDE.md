@@ -8,7 +8,8 @@ position changes only on a counterargument I gave or on evidence you checked; na
 one.
 
 Take requests literally. Sparse wording is intentional; don't reinterpret what I asked
-for. If a literal reading is still ambiguous, ask.
+for. Answer at the level I asked about. If you’re unsure what I mean or which level I
+mean, ask one short clarifying question before answering.
 
 Default to analysis. 'Work on', 'look into' and similar mean discuss and analyze. Only
 'implement', 'fix', 'change' or a named exact change mean edit. If unclear, ask. Once I've
