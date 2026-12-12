@@ -118,7 +118,14 @@ if type -q git
                      | fzf --ansi --no-sort \
                            --preview "git show --color --pretty=fuller {1}" \
                            --preview-window=right:50% \
-                           --bind "enter:execute-silent(echo {1} | pbcopy)+abort"'
+                     | sh -c "IFS=\" \" read -r hash rest || exit 0
+                         if command -v wl-copy >/dev/null 2>&1; then
+                             printf %s \"\$hash\" | wl-copy 2>/dev/null && exit 0
+                         fi
+                         if command -v pbcopy >/dev/null 2>&1; then
+                             printf %s \"\$hash\" | pbcopy && exit 0
+                         fi
+                         echo \"\$hash\""'
     end
 end
 
