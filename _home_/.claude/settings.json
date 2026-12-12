@@ -1,4 +1,12 @@
 {
+  "env": {
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
   "permissions": {
     "defaultMode": "default"
   },
@@ -10,19 +18,16 @@
     "rust-analyzer-lsp@claude-plugins-official": true
   },
   "feedbackDrafts": "off",
-  "tui": "default",
-  "autoMemoryEnabled": false,
-  "theme": "auto",
   "spinnerVerbs": {
     "mode": "replace",
-    "verbs": ["Working"]
+    "verbs": [
+      "Working"
+    ]
   },
   "env": {
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1"
   },
-  "attribution": {
-    "commit": "",
-    "pr": "",
-    "sessionUrl": false
-  }
+  "tui": "default",
+  "autoMemoryEnabled": false,
+  "theme": "auto"
 }
