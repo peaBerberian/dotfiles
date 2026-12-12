@@ -3,7 +3,7 @@ name = Paul Berberian
 email = paul.berberian@proton.me
 [diff]
 ; noprefix = true
-colorMoved = default
+; colorMoved = default
 [merge]
 conflictstyle = zdiff3
 [core]
